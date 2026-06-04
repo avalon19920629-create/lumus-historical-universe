@@ -1,0 +1,2 @@
+table_index,row_count,max_column_count,header_preview,matched_role,notes
+,0,0,,unavailable,Source fetch/parse failed: <urlopen error Tunnel connection failed: 403 Forbidden>; Live Wikipedia selected-change extraction unavailable; used bundled Wikipedia selected-changes seed.
