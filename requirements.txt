@@ -1,0 +1,1 @@
+# No runtime third-party dependencies; ingestion uses the Python standard library.

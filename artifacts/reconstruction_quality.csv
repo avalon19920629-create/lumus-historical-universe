@@ -1,0 +1,7 @@
+date,constituent_count,expected_count,missing_count,duplicate_count,source_coverage,quality_flag,notes
+2010-01-04,0,503,503,0,unavailable,low,"No base constituents are available. Run the build command in an environment that can access public source data, or provide data/processed/base_constituents.csv."
+2015-01-02,0,503,503,0,unavailable,low,"No base constituents are available. Run the build command in an environment that can access public source data, or provide data/processed/base_constituents.csv."
+2020-03-23,0,503,503,0,unavailable,low,"No base constituents are available. Run the build command in an environment that can access public source data, or provide data/processed/base_constituents.csv."
+2022-01-03,0,503,503,0,unavailable,low,"No base constituents are available. Run the build command in an environment that can access public source data, or provide data/processed/base_constituents.csv."
+2024-01-02,0,503,503,0,unavailable,low,"No base constituents are available. Run the build command in an environment that can access public source data, or provide data/processed/base_constituents.csv."
+2026-06-02,0,503,503,0,unavailable,low,"No base constituents are available. Run the build command in an environment that can access public source data, or provide data/processed/base_constituents.csv."
